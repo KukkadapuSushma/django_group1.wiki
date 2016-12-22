@@ -1,4 +1,9 @@
 Welcome to the django_group1 wiki!
+
+Build : sushma & kavitha
+
 hey everyone
+
 ---hey this is prasanna----
+
 ---hello am nikhitha---
