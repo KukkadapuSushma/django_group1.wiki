@@ -6,6 +6,6 @@ Team1 : Sushma, Prasanna, Nikitha would like to take resume builder module
 
 Team 4: Nandini, Aravinda, Lahari would like to work on faculty module.
 
-Team 3:Kavitha E Nair, Vinitha, Laxmi Devi would like to work on Login & TPO Module
+Team 2: Kavitha E Nair, Vinitha, Laxmi Devi would like to work on Login & TPO Module
 
-Team 2 : Rishika Haritha, Bhargavi , Deepika would like to work on Student module. 
+Team 3 : Rishika Haritha, Bhargavi , Deepika would like to work on Student module. 
